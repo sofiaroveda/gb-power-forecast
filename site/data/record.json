@@ -354,6 +354,12 @@
    "complete": true,
    "mae_model": 15.09,
    "mae_naive_2d": 17.5
+  },
+  {
+   "day": "2026-12-04",
+   "complete": false,
+   "mae_model": null,
+   "mae_naive_2d": null
   }
  ],
  "totals": {
