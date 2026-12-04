@@ -1,27 +1,27 @@
 {
  "first_day": "2024-04-01",
- "last_day": "2026-12-02",
- "days": 976,
- "half_hours": 46778,
+ "last_day": "2026-12-03",
+ "days": 977,
+ "half_hours": 46826,
  "scores": {
   "naive_2d": {
-   "mae": 27.09,
-   "rmse": 45.14,
+   "mae": 27.15,
+   "rmse": 45.22,
    "skill": 0.0
   },
   "naive_7d": {
-   "mae": 28.63,
-   "rmse": 46.78,
+   "mae": 28.64,
+   "rmse": 46.79,
    "skill": -0.06
   },
   "mean_7d": {
-   "mae": 23.43,
-   "rmse": 36.68,
+   "mae": 23.47,
+   "rmse": 36.74,
    "skill": 0.14
   },
   "model": {
-   "mae": 19.69,
-   "rmse": 31.84,
+   "mae": 19.76,
+   "rmse": 31.96,
    "skill": 0.27
   }
  },
@@ -128,12 +128,12 @@
   },
   {
    "quarter": "2026 Q4",
-   "days": 63,
+   "days": 64,
    "mae": {
-    "naive_2d": 39.68,
-    "naive_7d": 43.87,
-    "mean_7d": 34.7,
-    "model": 49.78
+    "naive_2d": 40.33,
+    "naive_7d": 43.9,
+    "mean_7d": 35.24,
+    "model": 50.38
    }
   }
  ]
