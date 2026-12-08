@@ -375,21 +375,27 @@
   },
   {
    "day": "2026-12-07",
-   "complete": false,
-   "mae_model": null,
-   "mae_naive_2d": null
+   "complete": true,
+   "mae_model": 25.98,
+   "mae_naive_2d": 34.47
   },
   {
    "day": "2026-12-08",
    "complete": false,
    "mae_model": null,
    "mae_naive_2d": null
+  },
+  {
+   "day": "2026-12-09",
+   "complete": false,
+   "mae_model": null,
+   "mae_naive_2d": null
   }
  ],
  "totals": {
-  "days": 62,
-  "half_hours": 2978,
-  "mae_model": 50.55,
-  "mae_naive_2d": 41.86
+  "days": 63,
+  "half_hours": 3026,
+  "mae_model": 50.16,
+  "mae_naive_2d": 41.75
  }
 }
