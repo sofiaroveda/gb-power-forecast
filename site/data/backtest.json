@@ -1,27 +1,27 @@
 {
  "first_day": "2024-04-01",
- "last_day": "2026-12-07",
- "days": 981,
- "half_hours": 47018,
+ "last_day": "2026-12-09",
+ "days": 983,
+ "half_hours": 47114,
  "scores": {
   "naive_2d": {
-   "mae": 27.28,
-   "rmse": 45.35,
+   "mae": 27.33,
+   "rmse": 45.38,
    "skill": 0.0
   },
   "naive_7d": {
-   "mae": 28.64,
-   "rmse": 46.75,
+   "mae": 28.68,
+   "rmse": 46.79,
    "skill": -0.05
   },
   "mean_7d": {
-   "mae": 23.5,
-   "rmse": 36.76,
+   "mae": 23.55,
+   "rmse": 36.8,
    "skill": 0.14
   },
   "model": {
-   "mae": 19.81,
-   "rmse": 32.03,
+   "mae": 19.83,
+   "rmse": 32.06,
    "skill": 0.27
   }
  },
@@ -33,7 +33,7 @@
     "naive_2d": 22.33,
     "naive_7d": 23.71,
     "mean_7d": 18.88,
-    "model": 15.12
+    "model": 15.14
    }
   },
   {
@@ -43,7 +43,7 @@
     "naive_2d": 21.86,
     "naive_7d": 24.67,
     "mean_7d": 18.97,
-    "model": 13.28
+    "model": 13.27
    }
   },
   {
@@ -53,7 +53,7 @@
     "naive_2d": 28.53,
     "naive_7d": 28.42,
     "mean_7d": 24.7,
-    "model": 17.94
+    "model": 17.93
    }
   },
   {
@@ -73,7 +73,7 @@
     "naive_2d": 29.28,
     "naive_7d": 26.88,
     "mean_7d": 22.37,
-    "model": 15.68
+    "model": 15.69
    }
   },
   {
@@ -113,7 +113,7 @@
     "naive_2d": 30.85,
     "naive_7d": 28.87,
     "mean_7d": 23.88,
-    "model": 20.85
+    "model": 20.84
    }
   },
   {
@@ -123,17 +123,17 @@
     "naive_2d": 36.21,
     "naive_7d": 37.4,
     "mean_7d": 33.08,
-    "model": 30.04
+    "model": 30.05
    }
   },
   {
    "quarter": "2026 Q4",
-   "days": 68,
+   "days": 70,
    "mae": {
-    "naive_2d": 41.46,
-    "naive_7d": 42.93,
-    "mean_7d": 34.97,
-    "model": 49.25
+    "naive_2d": 41.74,
+    "naive_7d": 43.14,
+    "mean_7d": 35.33,
+    "model": 48.75
    }
   }
  ]
