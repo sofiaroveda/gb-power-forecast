@@ -393,15 +393,15 @@
   },
   {
    "day": "2026-12-10",
-   "complete": false,
-   "mae_model": null,
-   "mae_naive_2d": null
+   "complete": true,
+   "mae_model": 31.56,
+   "mae_naive_2d": 73.66
   }
  ],
  "totals": {
-  "days": 65,
-  "half_hours": 3122,
-  "mae_model": 49.6,
-  "mae_naive_2d": 42.03
+  "days": 66,
+  "half_hours": 3170,
+  "mae_model": 49.33,
+  "mae_naive_2d": 42.51
  }
 }
